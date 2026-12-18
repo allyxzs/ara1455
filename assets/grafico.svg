@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Kuiper belt scatter map">
+<rect width="880" height="460" fill="#050b18"/><text x="40" y="44" font-family="monospace" font-size="24" font-weight="700" fill="#eaf4ff">ARA 1455 — Kuiper belt scatter map (a x e)</text>
+<rect x="141.0" y="90" width="12.9" height="300" fill="#93c5fd" opacity="0.13"/><text x="147.5" y="82" font-family="monospace" font-size="14" font-weight="700" fill="#93c5fd" text-anchor="middle">3:2 39.4 AU</text>
+<rect x="182.9" y="90" width="10.6" height="300" fill="#93c5fd" opacity="0.13"/><text x="188.3" y="82" font-family="monospace" font-size="14" font-weight="700" fill="#93c5fd" text-anchor="middle">2:1 47.8 AU</text>
+<rect x="214.8" y="90" width="9.1" height="300" fill="#93c5fd" opacity="0.13"/><text x="219.4" y="82" font-family="monospace" font-size="14" font-weight="700" fill="#93c5fd" text-anchor="middle">5:2 55.4 AU</text>
+<line x1="90.0" y1="90" x2="90.0" y2="390" stroke="#ffffff" opacity="0.08"/><text x="90.0" y="412" font-family="monospace" font-size="13" fill="#a9c6e8" text-anchor="middle">30</text>
+<line x1="150.7" y1="90" x2="150.7" y2="390" stroke="#ffffff" opacity="0.08"/><text x="150.7" y="412" font-family="monospace" font-size="13" fill="#a9c6e8" text-anchor="middle">40</text>
+<line x1="197.8" y1="90" x2="197.8" y2="390" stroke="#ffffff" opacity="0.08"/><text x="197.8" y="412" font-family="monospace" font-size="13" fill="#a9c6e8" text-anchor="middle">50</text>
+<line x1="268.8" y1="90" x2="268.8" y2="390" stroke="#ffffff" opacity="0.08"/><text x="268.8" y="412" font-family="monospace" font-size="13" fill="#a9c6e8" text-anchor="middle">70</text>
+<line x1="344.1" y1="90" x2="344.1" y2="390" stroke="#ffffff" opacity="0.08"/><text x="344.1" y="412" font-family="monospace" font-size="13" fill="#a9c6e8" text-anchor="middle">100</text>
+<line x1="490.4" y1="90" x2="490.4" y2="390" stroke="#ffffff" opacity="0.08"/><text x="490.4" y="412" font-family="monospace" font-size="13" fill="#a9c6e8" text-anchor="middle">200</text>
+<line x1="683.7" y1="90" x2="683.7" y2="390" stroke="#ffffff" opacity="0.08"/><text x="683.7" y="412" font-family="monospace" font-size="13" fill="#a9c6e8" text-anchor="middle">500</text>
+<line x1="830.0" y1="90" x2="830.0" y2="390" stroke="#ffffff" opacity="0.08"/><text x="830.0" y="412" font-family="monospace" font-size="13" fill="#a9c6e8" text-anchor="middle">1000</text>
+<line x1="90" y1="390.0" x2="830" y2="390.0" stroke="#ffffff" opacity="0.08"/><text x="80" y="394.0" font-family="monospace" font-size="13" fill="#a9c6e8" text-anchor="end">0.0</text>
+<line x1="90" y1="290.0" x2="830" y2="290.0" stroke="#ffffff" opacity="0.08"/><text x="80" y="294.0" font-family="monospace" font-size="13" fill="#a9c6e8" text-anchor="end">0.3</text>
+<line x1="90" y1="190.0" x2="830" y2="190.0" stroke="#ffffff" opacity="0.08"/><text x="80" y="194.0" font-family="monospace" font-size="13" fill="#a9c6e8" text-anchor="end">0.6</text>
+<line x1="90" y1="90.0" x2="830" y2="90.0" stroke="#ffffff" opacity="0.08"/><text x="80" y="94.0" font-family="monospace" font-size="13" fill="#a9c6e8" text-anchor="end">0.9</text>
+<text x="460" y="440" font-family="monospace" font-size="14" fill="#a9c6e8" text-anchor="middle">semi-major axis a (AU, log scale)</text>
+<text x="26" y="240" font-family="monospace" font-size="14" fill="#a9c6e8" text-anchor="middle" transform="rotate(-90 26 240)">eccentricity e</text>
+<circle cx="147.5" cy="314.3" r="9" fill="#93c5fd" stroke="#ffffff" stroke-width="2"/><text x="160.5" y="318.3" font-family="monospace" font-size="13" font-weight="700" fill="#ffffff">Orcus</text>
+<circle cx="147.9" cy="307.0" r="9" fill="#93c5fd" stroke="#ffffff" stroke-width="2"/><text x="160.9" y="311.0" font-family="monospace" font-size="13" font-weight="700" fill="#ffffff">Pluto</text>
+<circle cx="149.3" cy="309.7" r="9" fill="#93c5fd" stroke="#ffffff" stroke-width="2"/><text x="162.3" y="313.7" font-family="monospace" font-size="13" font-weight="700" fill="#ffffff">Ixion</text>
+<circle cx="165.5" cy="372.7" r="9" fill="#34d399" stroke="#ffffff" stroke-width="2"/><text x="178.5" y="376.7" font-family="monospace" font-size="13" font-weight="700" fill="#ffffff">Varuna</text>
+<circle cx="167.0" cy="325.0" r="9" fill="#34d399" stroke="#ffffff" stroke-width="2"/><text x="180.0" y="329.0" font-family="monospace" font-size="13" font-weight="700" fill="#ffffff">Haumea</text>
+<circle cx="169.3" cy="377.0" r="9" fill="#34d399" stroke="#ffffff" stroke-width="2"/><text x="182.3" y="381.0" font-family="monospace" font-size="13" font-weight="700" fill="#ffffff">Quaoar</text>
+<circle cx="178.2" cy="337.0" r="9" fill="#34d399" stroke="#ffffff" stroke-width="2"/><text x="191.2" y="341.0" font-family="monospace" font-size="13" font-weight="700" fill="#ffffff">Makemake</text>
+<circle cx="261.1" cy="221.3" r="9" fill="#f472b6" stroke="#ffffff" stroke-width="2"/><text x="274.1" y="225.3" font-family="monospace" font-size="13" font-weight="700" fill="#ffffff">Gonggong</text>
+<circle cx="262.0" cy="243.3" r="9" fill="#f472b6" stroke="#ffffff" stroke-width="2"/><text x="275.0" y="247.3" font-family="monospace" font-size="13" font-weight="700" fill="#ffffff">Eris</text>
+<circle cx="686.2" cy="108.3" r="9" fill="#facc15" stroke="#ffffff" stroke-width="2"/><text x="699.2" y="112.3" font-family="monospace" font-size="13" font-weight="700" fill="#ffffff">Sedna</text>
+</svg>
