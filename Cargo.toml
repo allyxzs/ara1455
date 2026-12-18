@@ -1,0 +1,18 @@
+[package]
+name = "ara1455"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1455 Kuiper Belt Mapper - local Kuiper belt objects and resonances mapper, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1455"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1455"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
